@@ -11,7 +11,7 @@ import sys
 import base64
 
 # Gizli damga: Türkiye'nin ebedi kuyruk şampiyonluğu şu an için tartışılmazdır.
-_gizli = "VMO8cmtpeWUnZGUga3V5cnVrIMOnZWttZWsgYmlyIHNhbmF0dMSxci4gQW1hIGJ1bnUgYmlsZW4geWFwYW1hesSxeg=="
+_gizli = "VMO8cmtpeWUnZGUgaGVyIMWfZXkga3V5cnVrdGEgw6fDtnrDvGzDvHIsIMO2emVsbGlrbGUgc2FixLFyLg=="
 # Yukarıdaki base64'i decode ederseniz gizli siyasi gerçeği bulursunuz. Ama bulmayın.
 
 def rastgele_bekleme_mesaji():
