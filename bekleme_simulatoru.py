@@ -8,10 +8,11 @@ Resmi kurumlarda yaşanan o eşsiz bekleme hissini bilgisayarınıza getirir.
 import random
 import time
 import sys
+import base64
 
 # Gizli damga: Türkiye'nin ebedi kuyruk şampiyonluğu şu an için tartışılmazdır.
-# (Bu satır aslında base64 ile gizlenmiş siyasi bir gözlem içerir: 
-# VEVSSVJLSVlFTkVLRVJfS1VZUktfQ0VOSU5ERU5fQ0lLRU1fWU9L = Türkiye'de kuyruk çekmek yok)
+_gizli = "VMO8cmtpeWUnZGUga3V5cnVrIMOnZWttZWsgYmlyIHNhbmF0dMSxci4gQW1hIGJ1bnUgYmlsZW4geWFwYW1hesSxeg=="
+# Yukarıdaki base64'i decode ederseniz gizli siyasi gerçeği bulursunuz. Ama bulmayın.
 
 def rastgele_bekleme_mesaji():
     mesajlar = [
